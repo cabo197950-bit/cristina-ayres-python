@@ -1,59 +1,68 @@
-# cristina-ayres-python
- homework Lesson 1 - Python Basics 
+# Section 1
 
-# ==========================================
-# Profile Card Builder
-# ==========================================
+name = "tina"
+age = 25
+height = 7
+is_student = "true"
 
-# Section 1 - Variables
+print (name, type(name))
+print (age, type(age))
+print (height, type(height))
+print (is_student, type(is_student))
+print ()
 
-name = "Tina Lopes"
-age = 45
-city = "Charlotte"
-occupation = "CEO"
+# Section 2
+user_name = input ("What is your name?")
 
-# Section 2 - Print Information
+birth_year_input = input ("What year were you born?")
 
-print("Name:", name)
-print("Age:", age)
-print("City:", city)
-print("Occupation:", occupation)
+birth_year = int(birth_year_input)
+current_year = 2026
+approx_age = current_year - birth_year
 
-# Section 3 - Formatted Profile Card
-
+print(f"Hi, {user_name}! You are approximately {approx_age} years old.")
 print()
-print("****************************")
-print("      PROFILE CARD")
-print("****************************")
-print("Name:       ", name)
-print("Age:        ", age)
-print("City:       ", city)
-print("Occupation: ", occupation)
-print("****************************")
 
-# Section 4 - String Formatting
-
+#Section 3
+num1_input = input ("Enter the first number: ")
+num2_input = input ("Enter the second number: ")
+num1 = float(num1_input)
+num2 = float(num2_input)
+product = num1 * num2
+print(f"{num1} x {num2} = {product}")
 print()
-print(f"{name} is {age} years old.")
-print(f"They live in {city}.")
-print(f"They work as a {occupation}.")
 
-# Section 5 - User Input
+#Section 4
+item_name = "python_textbook"
+price = 29.99
+quantity = 2
+total = price * quantity
 
+print("===========================")
+print("      RECEIPT")
+print("===========================")
+print(f"Item:     {item_name}")
+print(f"Price:    ${price}")
+print(f"Quantity:    {quantity}")
+print(f"Total:    ${total:.2f}")
+print("===========================")
 print()
-print("Create Your Own Profile")
 
-user_name = input("Enter your name: ")
-user_age = input("Enter your age: ")
-user_city = input("Enter your city: ")
-user_job = input("Enter your occupation: ")
+#Section 5
+profile_name = input ("Enter your name: ")
+hometown = input ("Enter your hometown: ")
+hobby = input ("Enter your favorite hobby: ")
+fun_fact = input ("Enter your favorite fun fact about yourself: ")
+profile_birth_year = int(input("Enter the year you were born: "))
+profile_age = current_year - profile_birth_year
 
-print()
-print("****************************")
-print("      PROFILE CARD")
-print("****************************")
-print(f"Name:       {user_name}")
-print(f"Age:        {user_age}")
-print(f"City:       {user_city}")
-print(f"Occupation: {user_job}")
-print("****************************")
+print("=============================")
+print(f"    PROFILE: {profile_name}")
+print("=============================")
+print(f"Hometown:   {hometown}")
+print(f"Hobby:      {hobby}")
+print(f"Fun Fact:   {fun_fact}")
+print(f"Age:        {profile_age}")
+print("=============================")
+
+
