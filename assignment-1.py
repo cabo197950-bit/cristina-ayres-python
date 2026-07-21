@@ -1,15 +1,16 @@
 # Section 1
 
-name = "tina"
-age = 25
-height = 7
-is_student = "true"
+# Section 1 - Variables and Types
 
-print (name, type(name))
-print (age, type(age))
-print (height, type(height))
-print (is_student, type(is_student))
-print ()
+name = "Tina Lopes"      # string
+age = 45                 # integer
+height = 5.4             # float
+is_student = True        # boolean
+
+print(name, type(name))
+print(age, type(age))
+print(height, type(height))
+print(is_student, type(is_student))
 
 # Section 2
 user_name = input ("What is your name?")
@@ -24,29 +25,28 @@ print(f"Hi, {user_name}! You are approximately {approx_age} years old.")
 print()
 
 #Section 3
-num1_input = input ("Enter the first number: ")
-num2_input = input ("Enter the second number: ")
-num1 = float(num1_input)
-num2 = float(num2_input)
-product = num1 * num2
-print(f"{num1} x {num2} = {product}")
-print()
+number1 = float(input("Enter the first number: "))
+number2 = float(input("Enter the second number: "))
+
+product = number1 * number2
+
+print(f"{number1} × {number2} = {product}")
 
 #Section 4
-item_name = "python_textbook"
+item = "Python textbook"
 price = 29.99
 quantity = 2
 total = price * quantity
 
 print("===========================")
-print("      RECEIPT")
+print("         RECEIPT")
 print("===========================")
-print(f"Item:     {item_name}")
-print(f"Price:    ${price}")
-print(f"Quantity:    {quantity}")
-print(f"Total:    ${total:.2f}")
+print(f"Item:      {item}")
+print(f"Price:     ${price:.2f}")
+print(f"Quantity:  {quantity}")
+print("---------------------------")
+print(f"Total:     ${total:.2f}")
 print("===========================")
-print()
 
 #Section 5
 profile_name = input ("Enter your name: ")
